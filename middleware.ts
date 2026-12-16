@@ -179,8 +179,26 @@ function applySecurityHeaders(response: NextResponse): NextResponse {
 //     crypto.randomBytes(32)-style token, which would need a migration)
 //     — flagged here rather than changed, since that's a schema/business-
 //     logic change outside this task's scope.
+// www → root redirect. Railway (which manages the domain) has no redirect
+// rules, so it's done here. Railway's proxy sets x-forwarded-host; fall back
+// to host. Only the exact www host redirects, so *.up.railway.app, health
+// checks and localhost are untouched.
+const WWW_HOST = "www.subbie-hq.com";
+const CANONICAL_ORIGIN = "https://subbie-hq.com";
+
+function requestHost(request: NextRequest): string {
+  const raw = request.headers.get("x-forwarded-host") ?? request.headers.get("host") ?? "";
+  // First entry if a proxy chain sent a list; drop any :port.
+  return raw.split(",")[0].trim().toLowerCase().replace(/:\d+$/, "");
+}
+
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
+
+  if (requestHost(request) === WWW_HOST) {
+    const target = `${CANONICAL_ORIGIN}${pathname}${request.nextUrl.search}`;
+    return applySecurityHeaders(NextResponse.redirect(target, 301));
+  }
 
   if (CSRF_PROTECTED_METHODS.has(request.method) && pathname.startsWith("/api/") && !isCsrfExempt(pathname)) {
     if (!isSameOriginRequest(request)) {

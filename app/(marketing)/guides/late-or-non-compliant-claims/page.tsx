@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { GuideArticleView } from "@/components/marketing/guide-article-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/guides/late-or-non-compliant-claims" },
   title: "Why Late or Non-Compliant Claims Cost Subcontractors Money | Subbie HQ",
   description:
     "How SA-2017 and the Construction Contracts Act 2002 govern payment and variation claim deadlines, why non-compliant claims get returned, and what it costs when they do."

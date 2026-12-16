@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { FeaturePageView } from "@/components/marketing/feature-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/features/insurance" },
   title: "Insurance Compliance for Subcontractors | Subbie HQ",
   description:
     "Keep every insurance certificate — Public Liability, Contract Works, Professional Indemnity and more — tracked, distributed, and never quietly expired."

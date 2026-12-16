@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { FeaturePageView } from "@/components/marketing/feature-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/features/contract-review" },
   title: "Understand Your Subcontract Before You Sign | Subbie HQ",
   description: "Upload your subcontract and get a plain-English breakdown of what's changed from standard terms, ranked by what actually matters."
 };

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { FeaturePageView } from "@/components/marketing/feature-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/features/approvals-automation" },
   title: "Get Sign-Off Without Chasing a Signature | Subbie HQ",
   description:
     "Site Managers and Main Contractors approve via a secure link — no app, no login required — and, if you want, let it send itself on schedule."

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { IndustryPageView } from "@/components/marketing/industry-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/industries/plumbing" },
   title: "Contract & Commercial Management for Plumbing Contractors | Subbie HQ",
   description: "Subbie HQ helps plumbing subcontractors track fixture changes, pipe re-routes, and re-work caused by other trades before they become disputed invoices."
 };

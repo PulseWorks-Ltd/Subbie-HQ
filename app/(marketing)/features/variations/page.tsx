@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { FeaturePageView } from "@/components/marketing/feature-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/features/variations" },
   title: "Site Instruction & Variation Management for Subcontractors | Subbie HQ",
   description:
     "Turn a Site Instruction into a fully-evidenced variation claim, then send it for approval with a secure link — no app, no login required."

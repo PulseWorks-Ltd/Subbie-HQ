@@ -18,6 +18,9 @@ export async function generateMetadata(): Promise<Metadata> {
   }
 
   return {
+    alternates: { canonical: "/" },
+    // Overrides the noindex set for the logged-in app in (app)/layout.tsx.
+    robots: { index: true, follow: true },
     title: "Subbie HQ | Contract & Commercial Management for Subcontractors",
     description:
       "Subbie HQ helps NZ and Australian subcontractors understand their contracts, manage Site Instructions and Variations, and prepare payment claims with confidence."

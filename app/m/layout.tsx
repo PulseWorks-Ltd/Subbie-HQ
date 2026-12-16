@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { redirect } from "next/navigation";
 import { auth, signOut } from "@/auth";
 import { PushNotificationsButton } from "@/components/mobile/push-notifications-button";
@@ -8,6 +9,11 @@ import { MobileNav } from "@/components/mobile/mobile-nav";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { getOrganisationMembership } from "@/lib/organisation";
 import { hasModuleAccess } from "@/lib/permissions";
+
+// Logged-in app, auth pages and token links: keep out of search results.
+export const metadata: Metadata = {
+  robots: { index: false, follow: true }
+};
 
 export default async function MobileLayout({ children }: { children: React.ReactNode }) {
   const session = await auth();

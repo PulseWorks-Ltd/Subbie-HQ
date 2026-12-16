@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
 // Purely a nav convenience between the platform-admin pages — does NOT
@@ -5,6 +6,11 @@ import Link from "next/link";
 // independent isPlatformAdmin check (see ai-usage/page.tsx and
 // organisations/page.tsx) and 404s for anyone without it; this layout adds
 // no new access logic, so it can't accidentally loosen or duplicate that.
+// Logged-in app, auth pages and token links: keep out of search results.
+export const metadata: Metadata = {
+  robots: { index: false, follow: true }
+};
+
 export default function PlatformAdminLayout({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen">

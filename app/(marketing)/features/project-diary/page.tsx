@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { FeaturePageView } from "@/components/marketing/feature-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/features/project-diary" },
   title: "Project Diary — Site Records & Client Updates for Subcontractors | Subbie HQ",
   description:
     "Photograph the site, talk instead of type, and turn a voice note into a professionally written client email with photos attached — a timestamped daily record without the evening admin."

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { FeaturePageView } from "@/components/marketing/feature-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/features/dayworks" },
   title: "Dayworks Recording for Subcontractors | Subbie HQ",
   description:
     "Photograph the dayworks sheet and let Subbie HQ read the crew, hours, and cost — then get it approved via a secure link, no app and no login required."

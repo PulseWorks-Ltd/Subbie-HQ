@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { FeaturePageView } from "@/components/marketing/feature-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/features/scope-programme" },
   title: "Scope & Programme Tracking for Subcontractors | Subbie HQ",
   description:
     "Know exactly what your contract scopes you into, and track the programme milestones you're actually held to — pulled straight from your own documents."

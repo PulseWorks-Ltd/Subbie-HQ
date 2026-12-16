@@ -13,6 +13,9 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-display" });
 const hankenGrotesk = Hanken_Grotesk({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-heading" });
 
 export const metadata: Metadata = {
+  // Single source of the canonical origin: every page's alternates.canonical
+  // is a path resolved against this (https, no www).
+  metadataBase: new URL("https://subbie-hq.com"),
   title: "Subbie HQ",
   description: "Contract, scope, programme and payment tracking for subcontractors."
 };

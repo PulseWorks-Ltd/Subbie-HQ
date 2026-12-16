@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { FeaturePageView } from "@/components/marketing/feature-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/features/team-permissions" },
   title: "Team & Permissions for Subcontractors | Subbie HQ",
   description:
     "Bring your whole team onto Subbie HQ, with each person seeing exactly what their role needs — never charged extra for adding another user."

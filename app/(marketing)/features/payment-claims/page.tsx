@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { FeaturePageView } from "@/components/marketing/feature-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/features/payment-claims" },
   title: "Payment Claims Built From Your Own Records | Subbie HQ",
   description:
     "Generate a Payment Claim straight from your Contract Schedule and Variations, with retention tracked automatically and a real PDF ready to send — not a spreadsheet rebuilt from memory every month."

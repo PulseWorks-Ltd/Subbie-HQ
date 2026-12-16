@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/compare/spreadsheets-and-paper" },
   title: "Subbie HQ vs Spreadsheets and Paper Records | Subcontractor Software",
   description: "Why subcontractors are moving from spreadsheets and paper dayworks sheets to Subbie HQ."
 };

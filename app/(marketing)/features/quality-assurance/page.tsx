@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { FeaturePageView } from "@/components/marketing/feature-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/features/quality-assurance" },
   title: "Quality Assurance & Health and Safety Records for Subcontractors | Subbie HQ",
   description:
     "Keep SSSPs, hazard registers, toolbox talks, inductions and QA sign-offs organised against the job, not scattered across whoever happened to take the photo."

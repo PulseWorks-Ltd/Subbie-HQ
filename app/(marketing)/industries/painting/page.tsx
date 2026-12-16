@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { IndustryPageView } from "@/components/marketing/industry-page-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/industries/painting" },
   title: "Contract & Commercial Management for Painting Contractors | Subbie HQ",
   description: "Subbie HQ helps painting subcontractors track spec changes, extra coats, and rework caused by other trades."
 };

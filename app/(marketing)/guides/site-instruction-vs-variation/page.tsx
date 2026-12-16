@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { GuideArticleView } from "@/components/marketing/guide-article-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/guides/site-instruction-vs-variation" },
   title: "Site Instruction vs Variation – Why the Difference Matters | Subbie HQ",
   description:
     "How SA-2017 draws the line between a site instruction and a claimable variation, the notification deadlines that protect your entitlement, and where subcontractors commonly lose money."

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { GuideArticleView } from "@/components/marketing/guide-article-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/guides/dayworks-labour-costs" },
   title: "Dayworks – Why Labour Costs Disappear (and How to Stop It) | Subbie HQ",
   description:
     "Why unsigned paper dayworks sheets quietly cost subcontractors their labour claims, what good dayworks evidence actually looks like, and how same-day approval fixes it."

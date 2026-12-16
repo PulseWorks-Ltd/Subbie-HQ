@@ -4,6 +4,7 @@ import { getOrganisationMembership } from "@/lib/organisation";
 import { PricingView } from "@/components/billing/pricing-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/pricing" },
   title: "Subbie HQ Pricing | Plans for Subcontractors, NZ & Australia",
   description: "Simple, transparent pricing for subcontractors. Unlimited projects, users, and evidence tracking on every plan."
 };

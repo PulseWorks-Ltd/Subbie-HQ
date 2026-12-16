@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { GuideArticleView } from "@/components/marketing/guide-article-view";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/guides/payment-claims-construction-contracts-act" },
   title: "Payment Claims Under the Construction Contracts Act — A Subcontractor's Guide | Subbie HQ",
   description:
     "A plain-English guide to what a valid payment claim needs under the Construction Contracts Act 2002, what happens if the Main Contractor doesn't respond in time, and how to protect your entitlement to be paid."

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { auth } from "@/auth";
 import { TopNav } from "@/components/top-nav";
 import { AccessBanner } from "@/components/access-banner";
@@ -5,6 +6,11 @@ import { FeatureAccessGate } from "@/components/feature-access-gate";
 import { getOrganisationMembership } from "@/lib/organisation";
 import { hasModuleAccess } from "@/lib/permissions";
 import { UnreadUpdatesIndicator } from "@/components/dashboard/unread-updates-indicator";
+
+// Logged-in app, auth pages and token links: keep out of search results.
+export const metadata: Metadata = {
+  robots: { index: false, follow: true }
+};
 
 const ACCESS_GRANTED_STATUSES = new Set(["pilot", "trialing", "active"]);
 
